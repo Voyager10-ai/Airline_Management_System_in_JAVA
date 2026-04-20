@@ -1,0 +1,10 @@
+# Java build artifacts
+*.class
+AirlineManagementSystem/build/
+AirlineManagementSystem/dist/
+
+# NetBeans private settings
+AirlineManagementSystem/nbproject/private/
+
+# OS generated files
+.DS_Store
